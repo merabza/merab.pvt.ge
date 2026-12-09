@@ -1,65 +1,311 @@
-<!DOCTYPE HTML>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="ka">
 <head>
-	<title>TITLE</title>
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta charset="UTF-8">
-	
-	
-	<!-- Font -->
-	
-	<link href="https://fonts.googleapis.com/css?family=Open+Sans:400,700%7CPoppins:400,500" rel="stylesheet">
-	
-	
-	<link href="common-css/ionicons.css" rel="stylesheet">
-	
-	
-	<link rel="stylesheet" href="common-css/jquery.classycountdown.css" />
-		
-	<link href="06-comming-soon/css/styles.css" rel="stylesheet">
-	
-	<link href="06-comming-soon/css/responsive.css" rel="stylesheet">
-	
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>მერაბ ზაკალაშვილი — პროგრამისტი, ქართული ენის ტექნოლოგიები</title>
+  <meta name="description" content="მერაბ ზაკალაშვილი — პროგრამისტი, რომელიც 1999 წლიდან ქმნის ქართული ენის კომპიუტერული დამუშავების ინსტრუმენტებს: მორფოლოგიურ პროცესორს, პროგრამა „ლექსიკოგრაფს“, ganmarteba.ge-ს და errata.ge-ს.">
+  <link rel="canonical" href="https://merab.pvt.ge/">
+  <link rel="alternate" hreflang="ka" href="https://merab.pvt.ge/">
+  <link rel="alternate" hreflang="en" href="https://merab.pvt.ge/en/">
+  <link rel="alternate" hreflang="x-default" href="https://merab.pvt.ge/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="მერაბ ზაკალაშვილი — პროგრამისტი, ქართული ენის ტექნოლოგიები">
+  <meta property="og:description" content="1999 წლიდან ვქმნი ქართული ენის კომპიუტერული დამუშავების ინსტრუმენტებს: მორფოლოგიურ პროცესორს, ელექტრონულ ლექსიკონებს და ტექსტების კორპუსებს.">
+  <meta property="og:url" content="https://merab.pvt.ge/">
+  <meta property="og:locale" content="ka_GE">
+  <meta property="og:locale:alternate" content="en_US">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600&family=Noto+Serif+Georgian:wght@700&display=swap">
+  <link rel="stylesheet" href="assets/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "მერაბ ზაკალაშვილი",
+    "alternateName": "Merab Zakalashvili",
+    "url": "https://merab.pvt.ge/",
+    "jobTitle": "პროგრამისტი",
+    "memberOf": {
+      "@type": "Organization",
+      "name": "ლინგვისტური ტექნოლოგიების ჯგუფი",
+      "url": "https://ltg.ge/"
+    },
+    "knowsAbout": ["ქართული ენის კომპიუტერული დამუშავება", "კომპიუტერული ლექსიკოგრაფია", "მორფოლოგიური ანალიზი", ".NET", "React"],
+    "sameAs": ["https://github.com/merabza"]
+  }
+  </script>
 </head>
 <body>
-	
-	<div class="main-area-wrapper" style="background-image:url(images/countdown-6-1600x900.jpg);">
-		<div class="main-area center-text" >
-			
-			<div class="display-table">
-				<div class="display-table-cell">
-					
-					<h1 class="title"><b>Comming Soon</b></h1>
-					<p class="desc font-white">Our website is currently undergoing scheduled maintenance.
-						We Should be back shortly. Thank you for your patience.</p>
-					<!--
-					<div id="normal-countdown" data-date="2018/01/01"></div>
-					
-					<a class="notify-btn" href="#"><b>NOTIFY US</b></a>
-					
-					<ul class="social-btn">
-						<li class="list-heading">Follow us for update</li>
-						<li><a href="#"><i class="ion-social-facebook"></i></a></li>
-						<li><a href="#"><i class="ion-social-twitter"></i></a></li>
-						<li><a href="#"><i class="ion-social-googleplus"></i></a></li>
-						<li><a href="#"><i class="ion-social-instagram-outline"></i></a></li>
-						<li><a href="#"><i class="ion-social-pinterest"></i></a></li>
-					</ul>
-					-->
-				</div><!-- display-table -->
-			</div><!-- display-table-cell -->
-		</div><!-- main-area -->
-	</div><!-- main-area-wrapper -->
-	
-	
-	<!-- SCIPTS -->
-	
-	<script src="common-js/jquery-3.1.1.min.js"></script>
-	
-	<script src="common-js/jquery.countdown.min.js"></script>
-	
-	<script src="common-js/scripts.js"></script>
-	
+  <a class="skip" href="#main">გადასვლა შინაარსზე</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">მერაბ ზაკალაშვილი</a>
+      <nav class="site-nav" aria-label="გვერდის ნაწილები">
+        <a href="#about">შესახებ</a>
+        <a href="#projects">პროექტები</a>
+        <a href="#publications">პუბლიკაციები</a>
+        <a href="#code">ღია კოდი</a>
+        <a href="#links">ბმულები</a>
+      </nav>
+      <a class="lang" href="en/" hreflang="en" lang="en">English</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">პროგრამისტი · ქართული ენის ტექნოლოგიები</p>
+          <h1>მერაბ ზაკალაშვილი</h1>
+          <p class="lead">1999 წლიდან ვქმნი ქართული ენის კომპიუტერული დამუშავების ინსტრუმენტებს: მორფოლოგიურ პროცესორს, ელექტრონულ ლექსიკონებს და ტექსტების კორპუსებს. პარალელურად ვაშენებ .NET და React სისტემებს და ღია კოდს ვაქვეყნებ.</p>
+          <p class="actions">
+            <a class="btn primary" href="#projects">პროექტები</a>
+            <a class="btn" href="https://github.com/merabza">GitHub</a>
+          </p>
+        </div>
+
+        <figure class="morph">
+          <p class="morph-word"><span class="s1">და</span><span class="s2">ვ</span><span class="s3">წერ</span><span class="s4">ე</span></p>
+          <p class="morph-gloss">ზმნა · წყვეტილი · I პირი · მხოლობითი</p>
+          <ol class="morph-parts">
+            <li class="s1"><span class="m">და</span><span class="t">ზმნისწინი</span></li>
+            <li class="s2"><span class="m">ვ</span><span class="t">პირის ნიშანი</span></li>
+            <li class="s3"><span class="m">წერ</span><span class="t">ძირი</span></li>
+            <li class="s4"><span class="m">ე</span><span class="t">მწკრივის ნიშანი</span></li>
+          </ol>
+          <figcaption>სიტყვის მორფოლოგიური ანალიზი. ასეთ ანალიზს და საპირისპირო ოპერაციას, სიტყვაფორმის სინთეზს, ქართული ენის მორფოლოგიური პროცესორი ასრულებს.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <p class="eyebrow">შესახებ</p>
+        <h2>ენათმეცნიერება და პროგრამირება ერთად</h2>
+        <div class="prose">
+          <p>ვარ პროგრამისტი <a href="https://ltg.ge/">ლინგვისტური ტექნოლოგიების ჯგუფში</a>. ეს ლინგვისტებისა და პროგრამისტების გუნდია, რომელიც 1998 წლიდან ქართული ენის კომპიუტერულ დამუშავებასა და კვლევაზე მუშაობს. ენათმეცნიერებთან, ქეთევან დათუკიშვილთან და ნანა ლოლაძესთან ერთად შევქმენით ქართული ენის ფორმალიზებული მორფოლოგიური მოდელი და მასზე დაფუძნებული მორფოლოგიური პროცესორი.</p>
+          <p>ჩემი ავტორობით შეიქმნა პროგრამა „ლექსიკოგრაფი“, რომლითაც ლექსიკონზე მუშაობის მთელი პროცესი იმართება. ამ პროგრამით მომზადდა „ქართული ლექსიკონი“: ბეჭდური გამოცემა 2014 წელს გამოვიდა, ელექტრონული ვერსია კი 2019 წლიდან <span class="nowrap"><a href="https://ganmarteba.ge/">ganmarteba.ge</a>-ზეა</span> ხელმისაწვდომი.</p>
+          <p>ამავე დროს ვარ .NET და React დეველოპერი: ვაშენებ ბექენდ კარკასებს, ავტომატიზაციისა და ინფრასტრუქტურის ინსტრუმენტებს, ვებ-კრაულერს. ამ ნამუშევრების დიდი ნაწილი ღია კოდად არის გამოქვეყნებული <a class="nowrap" href="https://github.com/merabza">GitHub-ზე</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="projects">
+      <div class="wrap">
+        <p class="eyebrow">პროექტები</p>
+        <h2>ლექსიკონები, ინსტრუმენტები, კორპუსები</h2>
+        <div class="cards">
+          <article class="card">
+            <p class="card-meta">2019 · ელექტრონული ლექსიკონი</p>
+            <h3><a href="https://ganmarteba.ge/">ganmarteba.ge</a></h3>
+            <p>„ქართული ლექსიკონი“: ქართული ენის ელექტრონული განმარტებითი ლექსიკონი, <span class="nowrap">40&nbsp;000-ზე</span> მეტი სიტყვა-სტატიით. განკუთვნილია მოსწავლეების, სტუდენტების, აბიტურიენტებისა და ქართული ენის ყველა შემსწავლელისთვის.</p>
+            <p class="role">როლი: კონცეფციის თანაავტორი და შემდგენელი, „ლექსიკოგრაფის“ ავტორი</p>
+          </article>
+
+          <article class="card">
+            <p class="card-meta">2006–2014 · პროგრამა</p>
+            <h3>„ლექსიკოგრაფი“</h3>
+            <p>ლექსიკოგრაფიული სამუშაოების მართვის პროგრამა: ლექსიკონის მონაცემთა ბაზისა და ფორმატის რედაქტირება, სამუშაოს ადმინისტრირება. მისი საშუალებით შეიქმნა „ქართული ლექსიკონი“.</p>
+            <p class="role">როლი: ავტორი</p>
+            <p class="more"><a href="https://doi.org/10.62235/dk.1.2022.7269">სტატია <span class="nowrap">Digital Kartvelology-ში</span>, 2022</a></p>
+          </article>
+
+          <article class="card">
+            <p class="card-meta">1999 წლიდან · ინსტრუმენტი</p>
+            <h3>ქართული ენის მორფოლოგიური პროცესორი</h3>
+            <p>ქართული ენის ფორმალიზებულ მოდელზე დაფუძნებული ინსტრუმენტი, რომელიც სამი ნაწილისგან შედგება: პროგრამა-რედაქტორი, სინთეზატორი და ანალიზატორი. ასრულებს თანამედროვე ქართული ენის სიტყვაფორმების სინთეზსა და ანალიზს.</p>
+            <p class="role">როლი: მოდელისა და პროცესორის თანაავტორი, პროგრამისტი</p>
+            <p class="more"><a href="https://grammar.ge/">ონლაინ ანალიზატორი: grammar.ge</a></p>
+          </article>
+
+          <article class="card">
+            <p class="card-meta">2009 · ელექტრონული ლექსიკონი</p>
+            <h3><a href="https://errata.ge/">errata.ge</a></h3>
+            <p>ენობრივ შეცდომათა ლექსიკონი: მორფოლოგიური, ორთოგრაფიული, პუნქტუაციური, სინტაქსური და სტილისტური შეცდომები, სწორი ფორმებითა და მაგალითებით. პროექტი განახორციელეს განათლებისა და მეცნიერების სამინისტრომ და არნოლდ ჩიქობავას ენათმეცნიერების ინსტიტუტმა.</p>
+            <p class="role">როლი: პროგრამისტი</p>
+          </article>
+
+          <article class="card">
+            <p class="card-meta">ილიას სახელმწიფო უნივერსიტეტი · კორპუსი</p>
+            <h3>„ვეფხისტყაოსნის“ პარალელური კორპუსი</h3>
+            <p>ქართულ-ინგლისური პარალელური კორპუსი, ქართული ენის კორპუსის (GLC) ორენოვანი ნაწილი.</p>
+            <p class="role">როლი: პროგრამული უზრუნველყოფის მხარდაჭერა</p>
+            <p class="more"><a href="http://oldcorpora.iliauni.edu.ge/?q=node/261">პროექტის გუნდი</a></p>
+          </article>
+
+          <article class="card">
+            <p class="card-meta">1999–2001 · ფონდი „ღია საზოგადოება – საქართველო“</p>
+            <h3>პირველი პროექტები</h3>
+            <p>თანამედროვე ქართული ენის სიტყვაფორმათა კომპიუტერული ლექსიკონი (1999–2000) და ქართული ენის გრამატიკის კომპიუტერული ცნობარი (2000–2001): ლინგვისტური ტექნოლოგიების ჯგუფის პროექტები.</p>
+          </article>
+        </div>
+
+        <div class="soon">
+          <p class="eyebrow">მზადდება</p>
+          <ul>
+            <li><a href="https://corpora.ge/">corpora.ge</a>: ქართული ტექსტების ერთიანი ანოტირებული კორპუსი სამეცნიერო კვლევისთვის</li>
+            <li><a href="https://gonieri.ge/">gonieri.ge</a>: ქართული ტექსტების საძიებო სისტემა</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="publications">
+      <div class="wrap">
+        <p class="eyebrow">პუბლიკაციები და მოხსენებები</p>
+        <h2>1999 წლიდან დღემდე</h2>
+        <p class="note">ნაშრომების უმეტესობა ქეთევან დათუკიშვილთან და ნანა ლოლაძესთან ერთად დაიწერა.</p>
+        <ul class="pubs">
+          <li>
+            <span class="year">2026</span>
+            <div>
+              <p class="title">ქართული ენის ლინგვისტური მოდელი სიტყვაფორმათა სინთეზისა და ანალიზისთვის</p>
+              <p class="venue">მოხსენება. საერთაშორისო ქართველოლოგიური კონფერენცია „საქართველო და კავკასია – წარსული, აწმყო, მომავალი“, საქართველოს უნივერსიტეტი. <a href="https://acgs.ug.edu.ge/ka/speaker/129">აბსტრაქტი</a></p>
+            </div>
+          </li>
+          <li>
+            <span class="year">2022</span>
+            <div>
+              <p class="title">პროგრამა „ლექსიკოგრაფი“ – ლექსიკოგრაფიული სამუშაოების მართვის ინსტრუმენტი</p>
+              <p class="venue">Digital Kartvelology, ტ. I. <a href="https://doi.org/10.62235/dk.1.2022.7269">DOI: 10.62235/dk.1.2022.7269</a></p>
+            </div>
+          </li>
+          <li>
+            <span class="year">2022</span>
+            <div>
+              <p class="title">პროგრამა „ლექსიკოგრაფი“</p>
+              <p class="venue">საერთაშორისო კონფერენცია „ენა და თანამედროვე ტექნოლოგიები – 2022“, მასალები, გვ. 32–33. <a href="https://ice.tsu.ge/wp-content/uploads/2022/08/%E1%83%9B%E1%83%90%E1%83%A1%E1%83%90%E1%83%9A%E1%83%94%E1%83%91%E1%83%98-%E1%83%99%E1%83%9D%E1%83%9C%E1%83%A4%E1%83%94%E1%83%A0%E1%83%94%E1%83%9C%E1%83%AA%E1%83%98%E1%83%90-2022-28.08.2022.pdf">PDF</a></p>
+            </div>
+          </li>
+          <li>
+            <span class="year">2015</span>
+            <div>
+              <p class="title">ქართული ენის ელექტრონული ლექსიკონის შედგენის პრინციპებისათვის</p>
+              <p class="venue">საერთაშორისო კონფერენცია „ენა და თანამედროვე ტექნოლოგიები“, თბილისი, გვ. 51–52.</p>
+            </div>
+          </li>
+          <li>
+            <span class="year">2013</span>
+            <div>
+              <p class="title">ლექსიკონების შედგენის პროგრამული ინსტრუმენტი</p>
+              <p class="venue">საერთაშორისო კონფერენცია „ქართული ენა და თანამედროვე ტექნოლოგიები“, თბილისი, გვ. 40–42.</p>
+            </div>
+          </li>
+          <li>
+            <span class="year">2010</span>
+            <div>
+              <p class="title">ლექსიკოგრაფიული სამუშაოების ორგანიზება და მართვა თანამედროვე ტექნოლოგიების გამოყენებით (პროგრამა „ლექსიკოგრაფი“)</p>
+              <p class="venue">I საერთაშორისო სიმპოზიუმი ლექსიკოგრაფიაში, ბათუმი.</p>
+            </div>
+          </li>
+          <li>
+            <span class="year">2009</span>
+            <div>
+              <p class="title">ენობრივ შეცდომათა ლექსიკონი</p>
+              <p class="venue">ელექტრონული ლექსიკონი, ახლა <a href="https://errata.ge/">errata.ge</a>.</p>
+            </div>
+          </li>
+          <li>
+            <span class="year">2005</span>
+            <div>
+              <p class="title" lang="en">Georgian National Corpus</p>
+              <p class="venue" lang="en">6th Tbilisi Symposium on Language, Logic and Computation.</p>
+            </div>
+          </li>
+          <li>
+            <span class="year">2005</span>
+            <div>
+              <p class="title">მორფოლოგიური ინფორმაციის სტრუქტურა ქართული ენის კორპუსისათვის</p>
+              <p class="venue">„ბუნებრივ ენათა დამუშავება“ III, თბილისი, გვ. 13–14.</p>
+            </div>
+          </li>
+          <li>
+            <span class="year">2004</span>
+            <div>
+              <p class="title">ქართული ენის კორპუსი (მიზნები და ამოცანები)</p>
+              <p class="venue">„ბუნებრივ ენათა დამუშავება“ II, თბილისი, გვ. 12–13.</p>
+            </div>
+          </li>
+          <li>
+            <span class="year">2003</span>
+            <div>
+              <p class="title" lang="en">Morphological Processor of the Georgian Language</p>
+              <p class="venue" lang="en">5th Tbilisi Symposium on Language, Logic and Computation, p. 16.</p>
+            </div>
+          </li>
+          <li>
+            <span class="year">2003</span>
+            <div>
+              <p class="title">ქართული ენის მანქანური დამუშავება (მორფოლოგიის დონე)</p>
+              <p class="venue">„ბუნებრივ ენათა დამუშავება“ I, თბილისი, გვ. 15–17.</p>
+            </div>
+          </li>
+          <li>
+            <span class="year">2001</span>
+            <div>
+              <p class="title" lang="en">The Program of Synthesis and Analysis of the Georgian Language</p>
+              <p class="venue" lang="en">4th Tbilisi Symposium on Language, Logic and Computation, pp. 14–15.</p>
+            </div>
+          </li>
+          <li>
+            <span class="year">1999</span>
+            <div>
+              <p class="title" lang="en">Formalized Morphological Model of Georgian Language</p>
+              <p class="venue" lang="en">3rd Tbilisi Symposium on Language, Logic and Computation, pp. 10–12.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section alt" id="code">
+      <div class="wrap">
+        <p class="eyebrow">ღია კოდი</p>
+        <h2>.NET და React სისტემები</h2>
+        <p class="section-intro">GitHub-ზე 2013 წლიდან ვაქვეყნებ კოდს. იქ 60-ზე მეტი საჯარო რეპოზიტორიაა: ბიბლიოთეკები, სერვისები და ინსტრუმენტები.</p>
+        <ul class="chips" aria-label="ტექნოლოგიები">
+          <li>C#</li>
+          <li>.NET</li>
+          <li>ASP.NET Core</li>
+          <li>Entity Framework Core</li>
+          <li>MS SQL Server</li>
+          <li>React</li>
+          <li>TypeScript</li>
+          <li>PowerShell</li>
+        </ul>
+        <div class="repos">
+          <a class="repo" href="https://github.com/merabza/BackendCarcass"><span class="repo-name">BackendCarcass</span><span class="repo-desc">ბექენდ აპლიკაციების საერთო კარკასი</span></a>
+          <a class="repo" href="https://github.com/merabza/ReactAppCarcass"><span class="repo-name">ReactAppCarcass</span><span class="repo-desc">React აპლიკაციების საერთო ნაწილი</span></a>
+          <a class="repo" href="https://github.com/merabza/SupportTools"><span class="repo-name">SupportTools</span><span class="repo-desc">დეველოპმენტის დამხმარე ინსტრუმენტები</span></a>
+          <a class="repo" href="https://github.com/merabza/DatabaseTools"><span class="repo-name">DatabaseTools</span><span class="repo-desc">სხვადასხვა ტიპის მონაცემთა ბაზებთან სამუშაო ინსტრუმენტები</span></a>
+          <a class="repo" href="https://github.com/merabza/AppCliTools"><span class="repo-name">AppCliTools</span><span class="repo-desc">CLI აპლიკაციების შექმნის ინსტრუმენტები</span></a>
+          <a class="repo" href="https://github.com/merabza/CrawlerService"><span class="repo-name">CrawlerService</span><span class="repo-desc">ვებ-კრაულერის სერვისი</span></a>
+        </div>
+        <p class="all-repos"><a href="https://github.com/merabza?tab=repositories">ყველა რეპოზიტორია GitHub-ზე →</a></p>
+      </div>
+    </section>
+
+    <section class="section" id="links">
+      <div class="wrap">
+        <p class="eyebrow">ბმულები</p>
+        <h2>სად ნახავთ ჩემს ნამუშევრებს</h2>
+        <ul class="link-list">
+          <li><a href="https://github.com/merabza"><span class="name">GitHub</span><span class="sub">github.com/merabza</span></a></li>          <li><a href="https://www.researchgate.net/publication/378112669_programa_leksikograpi_-_leksikograpiuli_samushaoebis_martvis_instrumenti"><span class="name">ResearchGate</span><span class="sub">„ლექსიკოგრაფი“, 2022</span></a></li>
+          <li><a href="https://ltg.ge/"><span class="name">ლინგვისტური ტექნოლოგიების ჯგუფი</span><span class="sub">ltg.ge</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 მერაბ ზაკალაშვილი</p>
+      <p><a href="en/" hreflang="en" lang="en">English version</a></p>
+    </div>
+  </footer>
 </body>
 </html>
